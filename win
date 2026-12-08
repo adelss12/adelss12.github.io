@@ -1,0 +1,1 @@
+irm "https://raw.githubusercontent.com/adelss12/winutil-ar/main/winutil.ps1" | iex
